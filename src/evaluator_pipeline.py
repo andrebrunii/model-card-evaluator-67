@@ -13,7 +13,7 @@ from cbra_calculator import (
 )
 
 # 1. Configurazione Percorsi e Modelli
-BASE_DIR = Path(r"C:\Users\andre\Documents\GitHub_Labs\model-card-evaluator-67")
+BASE_DIR = Path(__file__).resolve().parents[1]
 CBRA_DOC_PATH = BASE_DIR / "data" / "cbra_reference" / "Capabilities-Based Risk Assessment (CBRA) for AI Systems 20251124.pdf"
 CHROMA_DB_DIR = BASE_DIR / "chroma_cbra_db"
 

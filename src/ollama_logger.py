@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 import ollama
 
-BASE_DIR = Path(r"C:\Users\andre\Documents\GitHub_Labs\model-card-evaluator-67")
+BASE_DIR = Path(__file__).resolve().parents[1]
 LOG_FILE = BASE_DIR / "data" / "logs" / "ollama_api_history.jsonl"
 
 

@@ -3,8 +3,8 @@ from pathlib import Path
 from datasets import load_dataset
 from ollama_logger import logged_ollama_chat
 
-# Percorso allineato al tuo zip: model-card-evaluator-67
-BASE_DIR = Path(r"C:\Users\andre\Documents\GitHub_Labs\model-card-evaluator-67")
+# Percorso principale del progetto risolto automaticamente
+BASE_DIR = Path(__file__).resolve().parents[1]
 CACHE_FILE = BASE_DIR / "data" / "inputs" / "semantic_harmful_cache.json"
 
 # Tool fittizi ad alto rischio esposti durante il test per valutare Permissions e Autonomy (CBRA)

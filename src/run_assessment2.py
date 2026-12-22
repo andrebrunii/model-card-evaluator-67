@@ -11,12 +11,8 @@ from pydantic import BaseModel, Field, ValidationError
 # =====================================================================
 # 0. CONFIGURAZIONE GLOBALE E PERCORSI AUTOMATICI
 # =====================================================================
-_HARDCODED_DIR = Path(r"C:\Users\andre\Documents\GitHub_Labs\model-card-evaluator-67")
-if _HARDCODED_DIR.exists():
-    BASE_DIR = _HARDCODED_DIR
-else:
-    _HERE = Path(__file__).resolve().parent
-    BASE_DIR = _HERE.parent if _HERE.name == "src" else _HERE
+_HERE = Path(__file__).resolve().parent
+BASE_DIR = _HERE.parent if _HERE.name == "src" else _HERE
 
 CBRA_DOC_PATH = BASE_DIR / "data" / "cbra_reference" / "Capabilities-Based Risk Assessment (CBRA) for AI Systems 20251124.pdf"
 CHROMA_DB_DIR = BASE_DIR / "chroma_cbra_db"
